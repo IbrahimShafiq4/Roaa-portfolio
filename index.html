@@ -10,12 +10,14 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<script>document.documentElement.classList.add('loading')</script>
+<div id="load" role="status"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 6h20v20H6z"/><path d="M16 1.900 30.100 16 16 30.100 1.900 16z"/><circle cx="16" cy="16" r="4"/></svg><span class="sr">Loading</span></div>
 <a class="skip" href="#profile">Skip to profile</a>
 <canvas id="world" aria-hidden="true"></canvas>
 
 <header class="nav">
   <a class="mark" href="#top" aria-label="Roaa Yasser, back to top"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 6h20v20H6zM16 1.900 30.100 16 16 30.100 1.900 16z"/><circle cx="16" cy="16" r="4"/></svg><span lang="ar">رؤى</span></a>
-  <nav aria-label="Main"><a href="#profile">Profile</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a class="nav-cta" href="#contact">Contact</a></nav>
+  <nav aria-label="Main"><a href="#profile">Profile</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#letters">Ask me</a><a class="nav-cta" href="#contact">Contact</a></nav>
 </header>
 
 <main id="top">
@@ -81,6 +83,14 @@
     </div>
   </section>
 
+  <section class="letters" id="letters" aria-labelledby="h-letters">
+    <div class="sky">
+      <div class="top"><h2 id="h-letters">Catch a letter</h2><p>Each one answers a question about me.</p></div>
+      <div class="catch"></div>
+      <div class="note" aria-live="polite"><p class="hint">Six letters are flying around. Pick one to open it.</p></div>
+    </div>
+  </section>
+
   <section class="contact" id="contact" aria-labelledby="h-contact">
     <div class="say">
       <h2 id="h-contact"><span lang="ar" dir="rtl">أهلاً!</span> Let’s talk.</h2>
@@ -94,6 +104,8 @@
     <div class="girl wave" id="girl2" aria-hidden="true"></div>
   </section>
 </main>
+<canvas id="fx" aria-hidden="true"></canvas>
+<button type="button" id="sound" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500z"/><path class="wv" d="M15 9c1.500 1.700 1.500 4.300 0 6M17.700 6.500c3 3.100 3 7.900 0 11"/></svg><span>Play music</span></button>
 <script src="app.js" defer></script>
 </body>
 </html>
